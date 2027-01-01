@@ -25,6 +25,6 @@ English summary: The `tts/` files are the `vits-melo-tts-zh_en` model data distr
 
 ## 维护约定
 
-本仓库只存放静态模型数据与许可/说明文档：更新时不要改动 `tts/` 模型文件或第三方许可文本；来源、许可或文件清单变化时要同步更新本 README 与 [`NOTICE.md`](./NOTICE.md)。仓库暂未单独维护 `AGENTS.md`。
+本仓库只存放静态模型数据与许可/说明文档：更新时不要改动 `tts/` 模型文件或第三方许可文本；来源、许可或文件清单变化时要同步更新本 README 与 [`NOTICE.md`](./NOTICE.md)。修改前请先读 [AGENTS.md](AGENTS.md)。
 
 作者：[GitHub · maomao1OvO1](https://github.com/maomao1OvO1)
